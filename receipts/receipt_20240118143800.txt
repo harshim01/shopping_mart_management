@@ -1,0 +1,8 @@
+----- Receipt -----
+Timestamp: 20240118143800
+
+Purchased Items:
+rice - Quantity: 1 - Price: Rs.400
+
+Total Amount: Rs.380.00
+--------------------
